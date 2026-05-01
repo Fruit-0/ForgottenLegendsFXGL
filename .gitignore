@@ -1,0 +1,14 @@
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.code-workspace
+
+# Claude local settings
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
